@@ -1,0 +1,75 @@
+{
+  "checks": [
+    {
+      "scene": "S01",
+      "frame": 1,
+      "source_rgb48le_sha256": "83c99a346e56a72b668a3b4436a503bf1d4be304b38b0bf910f637b1dec68e84",
+      "render_rgb48le_sha256": "83c99a346e56a72b668a3b4436a503bf1d4be304b38b0bf910f637b1dec68e84",
+      "match": true
+    },
+    {
+      "scene": "S01",
+      "frame": 48,
+      "source_rgb48le_sha256": "8b743e52a23227fe984b31b130a9ffe23cd0ede8a9661997c663bff589e34f5e",
+      "render_rgb48le_sha256": "8b743e52a23227fe984b31b130a9ffe23cd0ede8a9661997c663bff589e34f5e",
+      "match": true
+    },
+    {
+      "scene": "S01",
+      "frame": 96,
+      "source_rgb48le_sha256": "9177da6469f8944b5b0042bbf033c7906e3b4675abac07e392626f1e1991affe",
+      "render_rgb48le_sha256": "9177da6469f8944b5b0042bbf033c7906e3b4675abac07e392626f1e1991affe",
+      "match": true
+    },
+    {
+      "scene": "S02",
+      "frame": 97,
+      "source_rgb48le_sha256": "3ac01239ec1e45551d55effaaea8c711741a639be1b154826b1668cfe5e4adc3",
+      "render_rgb48le_sha256": "3ac01239ec1e45551d55effaaea8c711741a639be1b154826b1668cfe5e4adc3",
+      "match": true
+    },
+    {
+      "scene": "S02",
+      "frame": 156,
+      "source_rgb48le_sha256": "588c169a5e063b0fe9b120a21516f1aadc8fc70e87f0ecd9c652e1a626b01c6d",
+      "render_rgb48le_sha256": "588c169a5e063b0fe9b120a21516f1aadc8fc70e87f0ecd9c652e1a626b01c6d",
+      "match": true
+    },
+    {
+      "scene": "S02",
+      "frame": 216,
+      "source_rgb48le_sha256": "652b1bec47ee25aaa616c2cafb9e228f509c4413a3655f07bda128cab88ebae3",
+      "render_rgb48le_sha256": "652b1bec47ee25aaa616c2cafb9e228f509c4413a3655f07bda128cab88ebae3",
+      "match": true
+    },
+    {
+      "scene": "S03",
+      "frame": 217,
+      "source_rgb48le_sha256": "9cd14b7f3db75fe6c4750fd904e16b168b15121e1c64684190d5c4dc075f3568",
+      "render_rgb48le_sha256": "9cd14b7f3db75fe6c4750fd904e16b168b15121e1c64684190d5c4dc075f3568",
+      "match": true
+    },
+    {
+      "scene": "S03",
+      "frame": 276,
+      "source_rgb48le_sha256": "52be6730d60fb22e8b48a8960a7cb8c7258fb02a68c89a9b83f29d7d4c692cd4",
+      "render_rgb48le_sha256": "52be6730d60fb22e8b48a8960a7cb8c7258fb02a68c89a9b83f29d7d4c692cd4",
+      "match": true
+    },
+    {
+      "scene": "S03",
+      "frame": 336,
+      "source_rgb48le_sha256": "421b56c4373d62358f89844bf484db87d35a504df3a6c2a8c9371b3ef77e9cbd",
+      "render_rgb48le_sha256": "421b56c4373d62358f89844bf484db87d35a504df3a6c2a8c9371b3ef77e9cbd",
+      "match": true
+    }
+  ],
+  "engine": "Cycles CPU",
+  "version": "4.3.2",
+  "scope": "Fresh processes and staging directory, same machine. Frame inputs hard-linked; Blender files and WAV copied.",
+  "vse": [
+    "VSE_PASS S01 1 96 //../04_render/S01/",
+    "VSE_PASS S02 97 216 //../04_render/S02/",
+    "VSE_PASS S03 217 336 //../04_render/S03/"
+  ]
+}
