@@ -1,0 +1,133 @@
+{
+  "suite": "Ember-5478-V2-Suite.zip",
+  "sha256": "39f6135e2e765d35395d774507499d1fe3ab2578fc43d8444445c1ffa5550b1a",
+  "bytes": 23932813,
+  "frames": [
+    {
+      "name": "Ember-5478-V2-Frames-0001-0024.zip",
+      "sha256": "1d0b26b3a1ce8ee1ae76d7603d66f8eec2a212f61808825ef40785bfa7fd2e68",
+      "bytes": 74808765,
+      "first": 1,
+      "last": 24,
+      "count": 24,
+      "seconds": 14.02
+    },
+    {
+      "name": "Ember-5478-V2-Frames-0025-0048.zip",
+      "sha256": "36da7ac4b3e32b5678f57a7685e02fd667796f9e69137efd581696d0ee655f8a",
+      "bytes": 77288004,
+      "first": 25,
+      "last": 48,
+      "count": 24,
+      "seconds": 13.59
+    },
+    {
+      "name": "Ember-5478-V2-Frames-0049-0072.zip",
+      "sha256": "5d4a3e1417ff0656f685f3cb7a5344916aa1d6abb85f554660d551d499a8ace8",
+      "bytes": 80342534,
+      "first": 49,
+      "last": 72,
+      "count": 24,
+      "seconds": 14.51
+    },
+    {
+      "name": "Ember-5478-V2-Frames-0073-0096.zip",
+      "sha256": "2a42fd8b7268fbb739f4fd3e11dae29a6f36b29fe888eca41f16548f5b9f6160",
+      "bytes": 81921651,
+      "first": 73,
+      "last": 96,
+      "count": 24,
+      "seconds": 13.3
+    },
+    {
+      "name": "Ember-5478-V2-Frames-0097-0120.zip",
+      "sha256": "58a40d18531ce817843909247e0bfb6a1845aea6b1802d01a9d93ebcde2be043",
+      "bytes": 81029654,
+      "first": 97,
+      "last": 120,
+      "count": 24,
+      "seconds": 15.35
+    },
+    {
+      "name": "Ember-5478-V2-Frames-0121-0144.zip",
+      "sha256": "1955f8a619c66f7cdf967b344c1480c5409e0d47cb9f5bd697267fb9289e09f9",
+      "bytes": 82306352,
+      "first": 121,
+      "last": 144,
+      "count": 24,
+      "seconds": 13.41
+    },
+    {
+      "name": "Ember-5478-V2-Frames-0145-0168.zip",
+      "sha256": "98a3f13d5af06f43fa64898d026399fa2386fa2224580f903c78e77156a8eaf1",
+      "bytes": 85233782,
+      "first": 145,
+      "last": 168,
+      "count": 24,
+      "seconds": 15.54
+    },
+    {
+      "name": "Ember-5478-V2-Frames-0169-0192.zip",
+      "sha256": "8b4d5638cda51b9af2942ef10620a29fe72feb2412a8e2a0fd888daddbf36762",
+      "bytes": 86009226,
+      "first": 169,
+      "last": 192,
+      "count": 24,
+      "seconds": 14.3
+    },
+    {
+      "name": "Ember-5478-V2-Frames-0193-0216.zip",
+      "sha256": "d29cb0995de5e65c43980cd0250ad61cead21fa0a123e70114d976d30690fbdf",
+      "bytes": 83291002,
+      "first": 193,
+      "last": 216,
+      "count": 24,
+      "seconds": 14.85
+    },
+    {
+      "name": "Ember-5478-V2-Frames-0217-0240.zip",
+      "sha256": "5f827b1c12623a5cb0b36f58d593f193516734ad3339a4e2ea63ddb0254cb892",
+      "bytes": 80820004,
+      "first": 217,
+      "last": 240,
+      "count": 24,
+      "seconds": 14.32
+    },
+    {
+      "name": "Ember-5478-V2-Frames-0241-0264.zip",
+      "sha256": "bd0f7610665ca3c57f51ceee32c2260f039126f70b33a39e15c3d08769266be1",
+      "bytes": 78756703,
+      "first": 241,
+      "last": 264,
+      "count": 24,
+      "seconds": 13.36
+    },
+    {
+      "name": "Ember-5478-V2-Frames-0265-0288.zip",
+      "sha256": "815ad7bb05dc15fcd97ea64388d2d84f401b16d219c5631b8ac3ec9624ca0376",
+      "bytes": 76657881,
+      "first": 265,
+      "last": 288,
+      "count": 24,
+      "seconds": 10.54
+    },
+    {
+      "name": "Ember-5478-V2-Frames-0289-0312.zip",
+      "sha256": "7d2b06c6b5e4a9c43fa3785d9684a2efa8f836dd6025aa964127dffd0eb2c075",
+      "bytes": 74188780,
+      "first": 289,
+      "last": 312,
+      "count": 24,
+      "seconds": 12.56
+    },
+    {
+      "name": "Ember-5478-V2-Frames-0313-0336.zip",
+      "sha256": "ed93d07dba4c291e3d00ea816b27a0a805cb2f2cf728f12985ffb278b31111b0",
+      "bytes": 72986035,
+      "first": 313,
+      "last": 336,
+      "count": 24,
+      "seconds": 10.98
+    }
+  ]
+}

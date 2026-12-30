@@ -1,0 +1,98 @@
+{
+  "scenes": [
+    {
+      "name": "S01",
+      "range": [
+        1,
+        96
+      ],
+      "meshes": 44,
+      "mat_slots": 44,
+      "poses": 3,
+      "samples": 19,
+      "look": "AgX - Medium High Contrast",
+      "engine": "CYCLES",
+      "device": "CPU",
+      "render_path": "//../04_render/S01/F_",
+      "rigid": false,
+      "animated": 2
+    },
+    {
+      "name": "S02",
+      "range": [
+        97,
+        216
+      ],
+      "meshes": 44,
+      "mat_slots": 44,
+      "poses": 3,
+      "samples": 19,
+      "look": "AgX - Medium High Contrast",
+      "engine": "CYCLES",
+      "device": "CPU",
+      "render_path": "//../04_render/S02/F_",
+      "rigid": false,
+      "animated": 2
+    },
+    {
+      "name": "S03",
+      "range": [
+        217,
+        336
+      ],
+      "meshes": 44,
+      "mat_slots": 44,
+      "poses": 3,
+      "samples": 19,
+      "look": "AgX - Medium High Contrast",
+      "engine": "CYCLES",
+      "device": "CPU",
+      "render_path": "//../04_render/S03/F_",
+      "rigid": false,
+      "animated": 2
+    }
+  ],
+  "videos": {
+    "Silent": {
+      "meta": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1280,
+          "height": 720,
+          "r_frame_rate": "24/1",
+          "avg_frame_rate": "24/1",
+          "duration": "14.000000",
+          "nb_read_frames": "336"
+        }
+      ],
+      "video": "SHA256=92725b67e6e6dbbf7fe4d3fac805fc59b1fcee63d32fe2afe6677aba3a427eb9"
+    },
+    "Sound": {
+      "meta": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1280,
+          "height": 720,
+          "r_frame_rate": "24/1",
+          "avg_frame_rate": "24/1",
+          "duration": "14.000000",
+          "nb_read_frames": "336"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "48000",
+          "channels": 2,
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "duration": "14.000000",
+          "nb_read_frames": "657"
+        }
+      ],
+      "video": "SHA256=92725b67e6e6dbbf7fe4d3fac805fc59b1fcee63d32fe2afe6677aba3a427eb9"
+    }
+  },
+  "elapsed_seconds": 5.076
+}

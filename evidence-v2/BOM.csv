@@ -1,0 +1,7 @@
+item,source,rights_or_tool,reference
+"Product, motion, materials, lighting, outputs",PhoenAIx Studio,Original concept for this order,RIGHTS.md
+06_audio/Sound.wav and sonic.py,"Original sound design, same order V1",Original non-music synthetic sound effects,https://github.com/hjh006/ember-5478/tree/9a0992cd22d05c85e3644e73b7b738eff60d086e
+Blender 4.3.2,Production software only,GPL,https://www.blender.org/about/license/
+FFmpeg / libx264,Encoding software only,Build-dependent GPL/LGPL,https://ffmpeg.org/legal.html
+Python / NumPy,Offline sound source and verification tools,PSF / BSD-3-Clause,https://numpy.org/doc/stable/license.html
+Pillow,"Preview labels, built-in typeface rendered to pixels",No font files included,https://pillow.readthedocs.io/en/stable/about.html#license

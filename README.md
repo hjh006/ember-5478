@@ -1,3 +1,5 @@
+**#5478 · [从此处核对 V2 的清单、权属、逐镜预览与复验数据](evidence-v2/README.md)**　[直接看时间线](https://github.com/hjh006/ember-5478/releases/download/v2.0.0/Ember-5478-V2-Timeline.jpg)。请以 V2 发行附件为准，旧版文件保留供回溯。
+
 # Ember V2 · 最新修订交付（#5478）
 
 **请以 [V2 正式 Release](https://github.com/hjh006/ember-5478/releases/tag/v2.0.0) 为主。** 该版包含全部 15 个 ZIP 分卷、完整可编辑 Blender 工程、336 帧序列与有声/静音成片。[新版交付说明](V2-DELIVERY.md)；[V1 固定历史版本](https://github.com/hjh006/ember-5478/tree/9a0992cd22d05c85e3644e73b7b738eff60d086e)。

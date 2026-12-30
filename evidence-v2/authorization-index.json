@@ -1,0 +1,58 @@
+{
+  "order": "5478",
+  "version": "V2",
+  "release": "https://github.com/hjh006/ember-5478/releases/tag/v2.0.0",
+  "release_tag_commit": "fbfb40d0b08cfe3cb34e4b58a91ac1e1107e4025",
+  "suite_sha256": "39f6135e2e765d35395d774507499d1fe3ab2578fc43d8444445c1ffa5550b1a",
+  "scope": "仅依实际约定的商业广告用途及可授予权利。保留原 RIGHTS.md 的所有边界。此索引不代签或扩大许可。",
+  "files": {
+    "project": {
+      "path": "01_project/Ember.blend",
+      "sha256": "14ac3b8fdc02069e96b23c3538a8594679a488addf2773e190c9214149a8c52d"
+    },
+    "terms": {
+      "path": "RIGHTS.md",
+      "sha256": "1d051332c291bc754eaa76bc5fea80d77748b715d5aa0c6fc02eac557121b06d"
+    },
+    "inventory": {
+      "path": "RightsFiles.csv",
+      "sha256": "2041244231ede12be4c44920e56415dbd3a287330c77c53072752e747e7f0ad4"
+    },
+    "source_and_tools": {
+      "path": "BOM.csv",
+      "sha256": "f40069020fdd644e07f5dcd391032e96b572d8bf7ee6fc2ea2214cc25757a540"
+    },
+    "observational_references": {
+      "path": "reference-to-model.md",
+      "sha256": "703e0ca75288c184adbb10d9be4c5156b2e3a67bfa5a9253e5e74a55c655e0c1"
+    },
+    "release_manifest": {
+      "path": "manifest.json",
+      "sha256": "5e61b6420363a186d2245082f467fbda3e93e4260233b8d1ae12e595ece03d72"
+    },
+    "editing": {
+      "path": "05_edit/Assembly.blend",
+      "sha256": "bd62abb9303de57e9a0d6c99e21c2412347991569058a6feebfa3ea9a65392fc"
+    },
+    "sound": {
+      "path": "06_audio/Sound.wav",
+      "sha256": "9439afb699bd956d8f9a9ac811c21caf399113580cb57734e158804063a7ae04"
+    },
+    "audio_source": {
+      "path": "06_audio/sonic.py",
+      "sha256": "044cc22422f92fe19fe9ac51f30154129b664eb2faae6fdcf25e9270b9cda14f"
+    },
+    "silent_master": {
+      "path": "07_output/Silent.mp4",
+      "sha256": "cbfe53ea996f0221c31b942fba434ea35170452b6b9efb3882beaef5b27f5209"
+    },
+    "sound_master": {
+      "path": "07_output/Sound.mp4",
+      "sha256": "1fcb3ef9b6652bbd9de6f664b53aadea22d80d535da9bf0209965266224fcd17"
+    },
+    "preview": {
+      "path": "08_preview/Timeline.jpg",
+      "sha256": "d349e8412d720fcd5d01438a5736fabb67dd3a5644d9dbbdead511b3057c0a8f"
+    }
+  }
+}
