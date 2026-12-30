@@ -1,3 +1,9 @@
+# Ember V2 · 最新修订交付（#5478）
+
+**请以 [V2 正式 Release](https://github.com/hjh006/ember-5478/releases/tag/v2.0.0) 为主。** 该版包含全部 15 个 ZIP 分卷、完整可编辑 Blender 工程、336 帧序列与有声/静音成片。[新版交付说明](V2-DELIVERY.md)；[V1 固定历史版本](https://github.com/hjh006/ember-5478/tree/9a0992cd22d05c85e3644e73b7b738eff60d086e)。
+
+---
+
 # 手冲咖啡壶 · Ember
 
 先看 `07_output/Sound.mp4` 或无音轨的 `07_output/Silent.mp4`。两版复用同一条 H.264 视频流，时长 14.000 秒，1280 × 720，24 fps。音效是原创非音乐设计，不表示实物声音。
